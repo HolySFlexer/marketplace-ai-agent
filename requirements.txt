@@ -1,6 +1,3 @@
-﻿pandas
+pandas
 openpyxl
-xlsxwriter
 python-dotenv
-rich
-typer
